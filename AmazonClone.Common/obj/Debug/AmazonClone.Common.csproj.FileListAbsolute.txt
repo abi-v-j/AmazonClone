@@ -1,0 +1,6 @@
+D:\AmazonClone\AmazonClone.Common\bin\Debug\AmazonClone.Common.dll
+D:\AmazonClone\AmazonClone.Common\bin\Debug\AmazonClone.Common.pdb
+D:\AmazonClone\AmazonClone.Common\obj\Debug\AmazonClone.Common.csproj.AssemblyReference.cache
+D:\AmazonClone\AmazonClone.Common\obj\Debug\AmazonClone.Common.csproj.CoreCompileInputs.cache
+D:\AmazonClone\AmazonClone.Common\obj\Debug\AmazonClone.Common.dll
+D:\AmazonClone\AmazonClone.Common\obj\Debug\AmazonClone.Common.pdb

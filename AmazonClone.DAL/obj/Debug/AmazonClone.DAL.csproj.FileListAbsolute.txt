@@ -1,0 +1,11 @@
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.DAL.dll
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.DAL.pdb
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.Abstract.dll
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.Models.dll
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.Abstract.pdb
+D:\AmazonClone\AmazonClone.DAL\bin\Debug\AmazonClone.Models.pdb
+D:\AmazonClone\AmazonClone.DAL\obj\Debug\AmazonClone.DAL.csproj.AssemblyReference.cache
+D:\AmazonClone\AmazonClone.DAL\obj\Debug\AmazonClone.DAL.csproj.CoreCompileInputs.cache
+D:\AmazonClone\AmazonClone.DAL\obj\Debug\AmazonClone.DAL.csproj.CopyComplete
+D:\AmazonClone\AmazonClone.DAL\obj\Debug\AmazonClone.DAL.dll
+D:\AmazonClone\AmazonClone.DAL\obj\Debug\AmazonClone.DAL.pdb

@@ -1,0 +1,9 @@
+D:\AmazonClone\AmazonClone.Abstract\bin\Debug\AmazonClone.Abstract.dll
+D:\AmazonClone\AmazonClone.Abstract\bin\Debug\AmazonClone.Abstract.pdb
+D:\AmazonClone\AmazonClone.Abstract\bin\Debug\AmazonClone.Models.dll
+D:\AmazonClone\AmazonClone.Abstract\bin\Debug\AmazonClone.Models.pdb
+D:\AmazonClone\AmazonClone.Abstract\obj\Debug\AmazonClone.Abstract.csproj.AssemblyReference.cache
+D:\AmazonClone\AmazonClone.Abstract\obj\Debug\AmazonClone.Abstract.csproj.CoreCompileInputs.cache
+D:\AmazonClone\AmazonClone.Abstract\obj\Debug\AmazonClone.Abstract.csproj.CopyComplete
+D:\AmazonClone\AmazonClone.Abstract\obj\Debug\AmazonClone.Abstract.dll
+D:\AmazonClone\AmazonClone.Abstract\obj\Debug\AmazonClone.Abstract.pdb

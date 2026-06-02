@@ -1,0 +1,16 @@
+CREATE DATABASE AmazonCloneDb;
+GO
+
+USE AmazonCloneDb;
+GO
+
+CREATE TABLE dbo.Categories
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    CategoryName NVARCHAR(100) NOT NULL,
+    IsActive BIT NOT NULL DEFAULT 1,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedAt DATETIME NULL
+);
+GO

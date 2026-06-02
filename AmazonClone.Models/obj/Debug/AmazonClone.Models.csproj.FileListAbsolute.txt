@@ -1,0 +1,6 @@
+D:\AmazonClone\AmazonClone.Models\bin\Debug\AmazonClone.Models.dll
+D:\AmazonClone\AmazonClone.Models\bin\Debug\AmazonClone.Models.pdb
+D:\AmazonClone\AmazonClone.Models\obj\Debug\AmazonClone.Models.csproj.AssemblyReference.cache
+D:\AmazonClone\AmazonClone.Models\obj\Debug\AmazonClone.Models.csproj.CoreCompileInputs.cache
+D:\AmazonClone\AmazonClone.Models\obj\Debug\AmazonClone.Models.dll
+D:\AmazonClone\AmazonClone.Models\obj\Debug\AmazonClone.Models.pdb

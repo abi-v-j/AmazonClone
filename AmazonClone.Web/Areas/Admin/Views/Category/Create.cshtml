@@ -1,0 +1,43 @@
+﻿@model AmazonClone.Models.Category
+
+@{
+    ViewBag.Title = "Create Category";
+}
+
+<h2>Create Category</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <p style="color:green">@TempData["SuccessMessage"]</p>
+}
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <p style="color:red">@ViewBag.ErrorMessage</p>
+}
+
+@using (Html.BeginForm("Create", "Category", FormMethod.Post, new { id = "categoryCreateForm" }))
+{
+    <label>Category Name</label>
+    <br />
+
+    @Html.TextBoxFor(m => m.CategoryName)
+
+    <br />
+    <span id="categoryNameError" style="color:red"></span>
+
+    <br />
+    <br />
+
+    <label>
+        @Html.CheckBoxFor(m => m.IsActive)
+        Active
+    </label>
+
+    <br />
+    <br />
+
+    <button type="submit">Save Category</button>
+}
+
+<script src="@Url.Content("~/Scripts/app/admin/category/category-create.js")"></script>

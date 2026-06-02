@@ -1,0 +1,60 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard";
+}
+
+<h2>Admin Dashboard</h2>
+
+<p>Welcome to Amazon Clone Admin Panel</p>
+
+<hr />
+
+<div style="display:flex; gap:20px; flex-wrap:wrap;">
+
+    <div style="border:1px solid #ccc; padding:20px; width:200px;">
+        <h3>Categories</h3>
+        <h2>@ViewBag.TotalCategories</h2>
+        <a href="@Url.Action("Create", "Category", new { area = "Admin" })">Manage Categories</a>
+    </div>
+
+    <div style="border:1px solid #ccc; padding:20px; width:200px;">
+        <h3>Products</h3>
+        <h2>@ViewBag.TotalProducts</h2>
+        <a href="#">Manage Products</a>
+    </div>
+
+    <div style="border:1px solid #ccc; padding:20px; width:200px;">
+        <h3>Orders</h3>
+        <h2>@ViewBag.TotalOrders</h2>
+        <a href="#">Manage Orders</a>
+    </div>
+
+    <div style="border:1px solid #ccc; padding:20px; width:200px;">
+        <h3>Customers</h3>
+        <h2>@ViewBag.TotalCustomers</h2>
+        <a href="#">Manage Customers</a>
+    </div>
+
+</div>
+
+<br />
+
+<h3>Quick Links</h3>
+
+<ul>
+    <li>
+        <a href="@Url.Action("Create", "Category", new { area = "Admin" })">
+            Create Category
+        </a>
+    </li>
+
+    <li>
+        <a href="@Url.Action("Index", "Home", new { area = "Admin" })">
+            Admin Dashboard
+        </a>
+    </li>
+    <li>
+        <a href="@Url.Action("CategoryList", "List", new { area = "Admin" })">
+            List Category
+        </a>
+    </li>
+</ul>
